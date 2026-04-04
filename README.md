@@ -1,6 +1,6 @@
-# check-deadlines
-
 <div align="center">
+
+# check-deadlines
 
 [![Claude Code](https://img.shields.io/badge/Claude_Code-Slash_Command-6B4FBB?style=flat-square&logo=anthropic&logoColor=white)]()
 [![MCP](https://img.shields.io/badge/MCP-canvas--ed--mcp-009688?style=flat-square)](https://github.com/r1ckyIn/canvas-ed-mcp)
