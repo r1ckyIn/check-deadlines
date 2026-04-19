@@ -16,6 +16,12 @@
 
 ## English
 
+## Demo
+
+![Demo](demo.gif)
+
+To regenerate: `vhs demo.tape`
+
 ### Overview
 
 `/check-deadlines` is a Claude Code slash command (skill) that performs automated multi-source deadline investigation for university students. It queries Canvas LMS, Ed Discussion, Ed Lessons, and Unit Outlines in parallel, cross-validates dates across sources, and updates a structured Obsidian dashboard.
@@ -90,6 +96,10 @@ The skill is designed to be adapted to any university that uses Canvas LMS and E
 | Dashboard Path | Your Obsidian vault path |
 | Week Structure | Your semester calendar dates |
 | Phase 2 threshold | Days before deadline for deep read (default: 14) |
+
+### Why Story
+
+`check-deadlines` exists because USyd's Canvas LMS and Ed Discussion expose deadline data separately, and I kept missing submissions when assignments straddled platforms. This tool aggregates both sources through an MCP server (`canvas-ed-mcp`) and Claude Code's CLI surface, so a single `/check-deadlines` invocation surfaces everything due — with cross-source confidence ratings and a dashboard write-back. Built to scratch my own itch; the AI-augmented workflow angle is that aggregation logic lives in Claude's reasoning loop, not in hard-coded glue code.
 
 ---
 
